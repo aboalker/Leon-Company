@@ -1,0 +1,32 @@
+.portfolio {
+    margin-top: 40px;
+    margin-bottom: 40px;
+    background-color: var( --section-background);
+}
+.portfolio .container {
+    margin-top: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.portfolio .container figure {
+    background-color: white;
+    width: fit-content;
+    position: relative;
+    margin-right: 0;
+}
+.portfolio .container figure img {
+    width: 350px;
+}
+.portfolio .container figure h1 {
+    font-size: 20px;
+    margin-top: 25px;
+    margin-left: 10px;
+}
+.portfolio .container figure p {
+    color: #777;
+    line-height: 1.6;
+    margin-left: 10px;
+}
+
+

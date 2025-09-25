@@ -1,0 +1,80 @@
+.header .container {
+    padding-top: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.header .container .logo {
+    width: 70px;
+}
+.header .container .landing-list {
+    cursor: pointer;
+    display: flex;
+    align-items: end;
+    justify-content: center;
+    flex-direction: column;
+    width: 40px;
+    
+}
+.header .container .landing-list .line-list {
+    background-color:black;
+    width: 100%;
+    margin-top: 5px;
+    height: 3px;
+}
+.header .container .landing-list .line-tow {
+    width: 70%;
+}
+.header .container .landing-list:hover .line-tow {
+    width: 100%;
+}
+.header .container .landing-list .arrow_drop_down {
+    font-size: 40px;
+    visibility: hidden;
+}
+.header .container .landing-list:hover .arrow_drop_down {
+    visibility:visible;
+}
+.header .container .landing-list ul {
+    position: absolute;
+    display: none;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+
+    background-color: #f6f6f6;
+}
+.header .container .landing-list ul li a {
+    display: block;
+    text-decoration: none;
+    color: #333;
+}
+.header .container .landing-list:hover ul {
+    display: flex;
+    align-items: start;
+    justify-content: center;
+    flex-direction: column;
+}
+.landing-txt {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    background-image: url(../imgs/landing.jpg);
+    background-size: cover;
+    height: calc(100vh - 64px);
+    position: relative;
+    text-align: center;
+}
+.landing-txt h1 {
+    margin: 0;
+    font-weight: bold;
+    font-size: 45px;
+    color: var(--main-color);
+}
+.landing-txt p {
+    font-size: 19px;
+    line-height: 1.8;
+    max-width: 340px;
+}
+

@@ -1,0 +1,26 @@
+.about .container { 
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    margin-top: 30px;
+}
+.about .container figure img {
+    max-width: 260px;
+}
+.about .container article { 
+    max-width: 650px;
+}
+.about .container article p {
+    font-weight: 700;
+    line-height: 2.2;
+    margin-bottom: 40px;
+}
+.about .container article .tow {
+    font-weight: 100;
+    margin-top: 40px;
+    color: #777;
+}
+.about .container article hr {
+    width: 50%;
+    background-color: var(--main-color);
+}
